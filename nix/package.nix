@@ -46,7 +46,7 @@ pkgs.stdenvNoCC.mkDerivation (finalAttrs: {
     inherit (finalAttrs) pname version src;
     inherit pnpm;
     fetcherVersion = 4;
-    hash = pkgs.lib.fakeHash;
+    hash = "sha256-C6adw9Xfz9eoTXrxGugwNGJ35q1Y+ob/gt2bQBBsjtc=";
   };
 
   doCheck = true;
