@@ -50,7 +50,7 @@ jobs:
       - name: Checkout trusted base
         uses: actions/checkout@v7
       - name: Install Nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
       - name: Validate title with gitlint
